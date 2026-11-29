@@ -1306,6 +1306,9 @@
       "indexed_usb": {
         "name": "USB {index}"
       },
+      "infrared_sensor_off": {
+        "name": "Disable infrared sensor"
+      },
       "ionizer": {
         "name": "Ionizer"
       },
@@ -1398,6 +1401,9 @@
       },
       "sterilization": {
         "name": "Sterilization"
+      },
+      "store_full_notify": {
+        "name": "Waste bin full notification"
       },
       "switch": {
         "name": "Switch"

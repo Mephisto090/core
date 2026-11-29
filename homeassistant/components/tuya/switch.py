@@ -602,6 +602,31 @@ SWITCHES: dict[DeviceCategory, tuple[TuyaSwitchEntityDescription, ...]] = {
             translation_key="auto_clean",
             entity_category=EntityCategory.CONFIG,
         ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.CHILD_LOCK,
+            translation_key="child_lock",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.INFRARED_SENSOR_OFF,
+            translation_key="infrared_sensor_off",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.SLEEP,
+            translation_key="sleep",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.STORE_FULL_NOTIFY,
+            translation_key="store_full_notify",
+            entity_category=EntityCategory.CONFIG,
+        ),
+        TuyaSwitchEntityDescription(
+            key=DPCode.UV,
+            translation_key="uv_sterilization",
+            entity_category=EntityCategory.CONFIG,
+        ),
     ),
     DeviceCategory.MZJ: (
         TuyaSwitchEntityDescription(

@@ -776,6 +776,7 @@ class DPCode(StrEnum):
     HUMIDITY_OUTDOOR_3 = "humidity_outdoor_3"  # Outdoor humidity
     HUMIDITY_SET = "humidity_set"  # Humidity setting
     HUMIDITY_VALUE = "humidity_value"  # Humidity
+    INFRARED_SENSOR_OFF = "infrared_sensor_off"
     INLET_TEMP = "inlet_temp"  # Inlet temperature
     INSTALLATION_HEIGHT = "installation_height"
     INVERTER_OUTPUT_POWER = "inverter_output_power"
@@ -918,6 +919,7 @@ class DPCode(StrEnum):
     START = "start"  # Start
     STATUS = "status"
     STERILIZATION = "sterilization"  # Sterilization
+    STORE_FULL_NOTIFY = "store_full_notify"
     SUCTION = "suction"
     SUPPLY_FREQUENCY = "supply_frequency"
     SWING = "swing"  # Swing mode
