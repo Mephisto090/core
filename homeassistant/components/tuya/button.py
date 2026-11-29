@@ -49,6 +49,10 @@ BUTTONS: dict[DeviceCategory, tuple[TuyaButtonEntityDescription, ...]] = {
             entity_category=EntityCategory.CONFIG,
         ),
         TuyaButtonEntityDescription(
+            key=DPCode.LEVEL_CAT_LITTER,
+            translation_key="level_cat_litter",
+        ),
+        TuyaButtonEntityDescription(
             key=DPCode.START,
             translation_key="start_cleaning",
         ),

@@ -792,6 +792,7 @@ class DPCode(StrEnum):
     LEVEL = "level"
     LEVEL_1 = "level_1"
     LEVEL_2 = "level_2"
+    LEVEL_CAT_LITTER = "level_cat_litter"
     LEVEL_CURRENT = "level_current"
     LIGHT = "light"  # Light
     LIGHT_MODE = "light_mode"

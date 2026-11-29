@@ -48,6 +48,12 @@ async def test_platform_setup_and_discovery(
         ),
         pytest.param(
             "msp_unvgwjvxa1dgmzjz",
+            "button.smart_litter_box_level_litter",
+            "level_cat_litter",
+            id="level_cat_litter",
+        ),
+        pytest.param(
+            "msp_unvgwjvxa1dgmzjz",
             "button.smart_litter_box_start_cleaning",
             "start",
             id="start_cleaning",

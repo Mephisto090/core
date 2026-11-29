@@ -233,6 +233,9 @@
       "factory_reset": {
         "name": "Factory reset"
       },
+      "level_cat_litter": {
+        "name": "Level litter"
+      },
       "manual_clean": {
         "name": "Manual clean"
       },
