@@ -179,20 +179,20 @@
     },
     "101": {
       "value_convert": "default",
-      "status_code": "empty_cat_litter",
+      "status_code": "level_cat_litter",
       "config_item": {
-        "statusFormat": "{\"empty_cat_litter\":\"$\"}",
+        "statusFormat": "{\"level_cat_litter\":\"$\"}",
         "valueDesc": "{}",
         "valueType": "Boolean",
         "enumMappingMap": {},
         "pid": "unvgwjvxa1dgmzjz"
       }
     },
-    "126": {
+    "102": {
       "value_convert": "default",
-      "status_code": "level_cat_litter",
+      "status_code": "empty_cat_litter",
       "config_item": {
-        "statusFormat": "{\"level_cat_litter\":\"$\"}",
+        "statusFormat": "{\"empty_cat_litter\":\"$\"}",
         "valueDesc": "{}",
         "valueType": "Boolean",
         "enumMappingMap": {},
