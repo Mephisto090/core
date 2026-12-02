@@ -45,6 +45,14 @@
     "factory_reset": {
       "type": "Boolean",
       "value": "{}"
+    },
+    "empty_cat_litter": {
+      "type": "Boolean",
+      "value": "{}"
+    },
+    "level_cat_litter": {
+      "type": "Boolean",
+      "value": "{}"
     }
   },
   "local_strategy": {
@@ -168,6 +176,28 @@
         "enumMappingMap": {},
         "pid": "unvgwjvxa1dgmzjz"
       }
+    },
+    "101": {
+      "value_convert": "default",
+      "status_code": "empty_cat_litter",
+      "config_item": {
+        "statusFormat": "{\"empty_cat_litter\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "unvgwjvxa1dgmzjz"
+      }
+    },
+    "126": {
+      "value_convert": "default",
+      "status_code": "level_cat_litter",
+      "config_item": {
+        "statusFormat": "{\"level_cat_litter\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "unvgwjvxa1dgmzjz"
+      }
     }
   },
   "status_range": {
@@ -225,6 +255,16 @@
       "type": "Boolean",
       "value": "{}",
       "report_type": null
+    },
+    "empty_cat_litter": {
+      "type": "Boolean",
+      "value": "{}",
+      "report_type": null
+    },
+    "level_cat_litter": {
+      "type": "Boolean",
+      "value": "{}",
+      "report_type": null
     }
   },
   "status": {
@@ -238,7 +278,9 @@
     "sleep_start_time": 0,
     "sleep_end_time": 0,
     "uv": true,
-    "factory_reset": false
+    "factory_reset": false,
+    "empty_cat_litter": false,
+    "level_cat_litter": false
   },
   "set_up": true,
   "support_local": true,

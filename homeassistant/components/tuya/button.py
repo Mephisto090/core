@@ -38,6 +38,10 @@ BUTTONS: dict[DeviceCategory, tuple[TuyaButtonEntityDescription, ...]] = {
     ),
     DeviceCategory.MSP: (
         TuyaButtonEntityDescription(
+            key=DPCode.EMPTY_CAT_LITTER,
+            translation_key="empty_cat_litter",
+        ),
+        TuyaButtonEntityDescription(
             key=DPCode.FACTORY_RESET,
             translation_key="factory_reset",
             entity_category=EntityCategory.DIAGNOSTIC,

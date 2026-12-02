@@ -230,6 +230,9 @@
       }
     },
     "button": {
+      "empty_cat_litter": {
+        "name": "Empty litter"
+      },
       "factory_reset": {
         "name": "Factory reset"
       },
